@@ -2,7 +2,7 @@
   
 <img src="https://github.com/user-attachments/assets/b18f79d6-ca23-4d0f-8deb-d20f4956cd32" align="center"/>
 
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=rookie%20%E2%99%A1&left_color=%2354b79a&right_color=%232f698b&logo=cloudflare&radius=10" alt="visitor badge" align="centre"/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=username.visitor-badge&left_text=cameras%20%E2%99%A1&left_color=%2354b79a&right_color=%232f698b&logo=cloudflare&radius=10" alt="visitor badge" align="centre"/>
 
 <p align="center">
 ${
