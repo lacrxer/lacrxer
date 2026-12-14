@@ -64,9 +64,12 @@ ${
 
 <p align="center">
 ${
-\color{#80ddbf}⚜Fan of:\
+\color{#80ddbf}⚜Fan\
+\color{#80ddbf}of:\
 \color{#80ecf2}lgbt,\
-\color{#59b5f6}Call of Duty,\
+\color{#59b5f6}Call\
+\color{#59b5f6}of\
+\color{#59b5f6}Duty,\
 \color{#5d94e6}F1,\
 \color{#3467b5}sleep.\
 }$
@@ -83,7 +86,8 @@ ${
 ${
 \color{#227e9d}⚜No\
 \color{#13c2b7}interactions:\
-\color{#06f284}sh ,  mfs\
+\color{#06f284}sh,\
+\color{#06f284}mfs.\
 }$
 
   .
