@@ -15,7 +15,10 @@ ${
 
 <p align="center">
 ${
-\color{#78dec3}☀_good\
+\color{#78dec3}☀_g\
+\color{#78dec3}_o\
+\color{#78dec3}_o\
+\color{#78dec3}_d\
 \color{#85ffa3} _n\
 \color{#85ffa3}_ight☾\
 }$
