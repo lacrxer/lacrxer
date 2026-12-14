@@ -83,9 +83,7 @@ ${
 ${
 \color{#227e9d}⚜No\
 \color{#13c2b7}interactions:\
-\color{#06f284}animalplay,\
-\color{#9bff6c}family relationsip,\
-\color{#fbf09e}delusions!!!\
+\color{#06f284}sh, mfs\
 }$
 
   .
