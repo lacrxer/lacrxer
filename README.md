@@ -19,7 +19,7 @@ ${
 \color{#78dec3}_o\
 \color{#78dec3}_o\
 \color{#78dec3}_d\
-\color{#85ffa3}__n\
+\color{#85ffa3}_n\
 \color{#85ffa3}_i\
 \color{#85ffa3}_g\
 \color{#85ffa3}_h\
