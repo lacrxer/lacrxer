@@ -16,7 +16,7 @@ ${
 <p align="center">
 ${
 \color{#78dec3}☀_good\
-\color{#85ffa3}_n\
+\color{#85ffa3} _n\
 \color{#85ffa3}_ight☾\
 }$
 </p>
