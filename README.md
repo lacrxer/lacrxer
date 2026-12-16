@@ -41,7 +41,7 @@ ${
 
 <p align="center">
 ${
-\color{#b5e48c}⚜My\
+\color{#b5e48c}⑅ My\
 \color{#99d98c}name\
 \color{#76c893}is\
 \color{#52b69a}Lacrxer.\
@@ -50,12 +50,12 @@ ${
 \color{#1a759f}call\
 \color{#1e6091}me\
 \color{#b5e48c}Lac/\
-\color{#99d98c}Le.\
+\color{#99d98c}Le .\
 }$
 
 <p align="center">
   ${
-\color{#c7e0a9}⚜I'm\
+\color{#c7e0a9}⑅ I'm\
 \color{#a3d38e}an\
 \color{#7bc775}introvert,\
 \color{#5eba6f}quiet,\
@@ -71,7 +71,7 @@ ${
 
 <p align="center">
 ${
-\color{#80ddbf}⚜Fan\
+\color{#80ddbf}⑅ Fan\
 \color{#80ddbf}of:\
 \color{#80ecf2}lgbt,\
 \color{#59b5f6}Call\
@@ -83,7 +83,7 @@ ${
 
 <p align="center">
 ${
-\color{#36dfbd}⚜My\
+\color{#36dfbd}⑅ My\
 \color{#4fe566}sweetie:\
 }$
 
@@ -91,13 +91,13 @@ ${
 
 <p align="center">
 ${
-\color{#227e9d}⚜No\
+\color{#227e9d}⑅ No\
 \color{#13c2b7}interactions:\
 \color{#06f284}sh,\
 \color{#06f284}mfs.\
 }$
 
-  .
+  𓊝
 
 <img width="80" src="https://github.com/user-attachments/assets/cc61e3a2-e852-42f0-9e83-4a99fe69ad54" />
 <img width="80" src="https://github.com/user-attachments/assets/9887ed29-f39e-401b-a34a-0f6e694a4f21" />
