@@ -6,7 +6,7 @@
 
 <p align="center">
 ${
-\color{#84e488}ふㄴove\
+\color{#84e488}𓍯ㄴove\
 \color{#6bce90}_you\
 \color{#54b79a}my\
 \color{#409da1}_rookie<3\
@@ -15,15 +15,15 @@ ${
 
 <p align="center">
 ${
-\color{#78dec3}☀_g\
-\color{#78dec3}_o\
-\color{#78dec3}_o\
-\color{#78dec3}_d.\
-\color{#85ffa3}_n\
-\color{#85ffa3}_i\
-\color{#85ffa3}_g\
-\color{#85ffa3}_h\
-\color{#85ffa3}_t☾\
+\color{#78dec3}🌬𝔤\
+\color{#78dec3}𝔬\
+\color{#78dec3}𝔬\
+\color{#78dec3}𝔡.\
+\color{#85ffa3}𝔫\
+\color{#85ffa3}𝔦\
+\color{#85ffa3}𝔤\
+\color{#85ffa3}𝔥\
+\color{#85ffa3}𝔱☾\
 }$
 </p>
 
@@ -35,7 +35,7 @@ ${
 
 <p align="center">
 ${
-  \color{#d9ed92}          hi☺           \
+  \color{#d9ed92}          hi 🌧           \
   }$
 </p>
 
