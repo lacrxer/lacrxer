@@ -58,8 +58,7 @@ ${
 \color{#c7e0a9}⑅ I'm\
 \color{#a3d38e}an\
 \color{#7bc775}introvert,\
-\color{#5eba6f}quiet,\
-\color{#37a27e}i\
+\color{#37a27e}I\
 \color{#26958b}often\
 \color{#3fb292}fall\
 \color{#2a836b}asleep.
@@ -73,7 +72,7 @@ ${
 ${
 \color{#80ddbf}⑅ Fan\
 \color{#80ddbf}of:\
-\color{#80ecf2}lgbt,\
+\color{#80ecf2}Lgbt,\
 \color{#59b5f6}Call\
 \color{#59b5f6}of\
 \color{#59b5f6}Duty,\
@@ -84,16 +83,16 @@ ${
 <p align="center">
 ${
 \color{#36dfbd}⑅ My\
-\color{#4fe566}sweetie:\
+\color{#4fe566}sweetiee:\
 }$
 
-[13s gay ♡](https://github.com/Aptx-sgh)
+[𝒷𝓊𝓉𝓉ℯ𝓇𝓈ℴ𝓉𝒸𝒽](https://github.com/Aptx-sgh)
 
 <p align="center">
 ${
 \color{#227e9d}⑅ No\
 \color{#13c2b7}interactions:\
-\color{#06f284}sh,\
+\color{#06f284}negative,\
 \color{#06f284}mfs.\
 }$
 
